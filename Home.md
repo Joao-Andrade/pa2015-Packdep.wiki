@@ -10,7 +10,21 @@ In figure 1 it is possible to se that package 3 dependes on package 2 and packag
 
 ###Packdep Style  
 This extension point allows to customize the way this component represents the packages.  
-It is possible to create many styles but only one is shown at any given time. But don't worry, it is possible to change between the styles by clicking on the icon on the top right corner of the view as shown in figure 2.
+It is possible to create many styles but only one is shown at any given time. But don't worry, it is possible to change between the styles by clicking on the icon on the top right corner of the view as shown in figure 2.  
+
+![figure 2](../../wiki_images/figure_2.png)  
+
+By clicking on the icon, it shows a list with the names of all the styles available and clicking on one of them activates that style.  
+Figure 3 and 4 shows a couple of styles.  
+
+![figure 3](../../wiki_images/figure_3.png)  
+![figure 4](../../wiki_images/figure_4.png)  
+
+It is possible to change the following parameters:  
+-a
+-b
+-c
+-d
 
 ###Packdep Action
 
