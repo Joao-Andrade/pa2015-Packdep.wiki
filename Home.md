@@ -2,7 +2,6 @@
 
 This component has the objective to show the dependencies between the packages of the work-space. This is a graphical component, so it creates a view where the packages are represented by nodes with the name of the package and if the package depends on another package, it will show an arrow from the package to the package it depends. The figure 1 shows this representation.  
 ![figure 1](https://github.com/Joao-Andrade/pa2015-Packdep/tree/master/wiki_images/figure_1.png)  
-[[https://github.com/Joao-Andrade/pa2015-Packdep/tree/master/wiki_images/figure_1.png]]
 In figure 1 it is possible to see that package 3 dependes on package 2 and package 2 depends on package 1.  
 
 ##Extension points  
