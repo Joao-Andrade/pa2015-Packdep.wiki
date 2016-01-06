@@ -46,7 +46,7 @@ When creating an extension the following parameters will be given to help create
 
 This allows to have multiple styles to analyse different aspects of the package and the workspace. For example, it is possible to have a style based on the number of classes each package has and check which has more classes or if there is a package with no classes at all, and another style to check if there are packages with more than a number of dependencies or if there are packages with many code lines or a few code lines.  
 
-For a tutorial how to implement an extension for this extension point check the [How-to Style] (/How-to_Style) section of this wiki.
+For a tutorial how to implement an extension for this extension point check the [How-to Style] (./How-to_Style) section of this wiki.
 
 ###Packdep Action
 
