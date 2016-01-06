@@ -4,7 +4,7 @@ This component has the objective to show the dependencies between the packages o
 
 ![figure 1](../../wiki_images/figure_1.png)  
 
-In figure 1 it is possible to se that package 3 dependes on package 2 and package 2 depends on package 1.  
+In figure 1 it is possible to see that package 3 dependes on package 2 and package 2 depends on package 1.  
 
 ##Extension points  
 
@@ -20,7 +20,7 @@ Figure 3 and 4 shows a couple of styles.
 ![figure 3](../../wiki_images/figure_3.png)  
 ![figure 4](../../wiki_images/figure_4.png)  
 
-It is possible to change the following parameters:  
+It is possible to change the following parameters for each package:  
 * **Color** - color of the package
 * **TextColor** - color of the name of the package
 * **HighlightColor** - color of the package when highlighted
