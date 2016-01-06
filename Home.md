@@ -21,12 +21,33 @@ Figure 3 and 4 shows a couple of styles.
 ![figure 4](../../wiki_images/figure_4.png)  
 
 It is possible to change the following parameters:  
--a
--b
--c
--d
+* **Color** - color of the package
+* **TextColor** - color of the name of the package
+* **HighlightColor** - color of the package when highlighted
+* **BorderColor** - border color of the nodes (packages)
+* **BorderHighlightColor** - border color when highlighted
+* **Size** - node (package) size
+* **TextFont** - text font of the name of the package
+* **BackgroundColor** - view's background color
+* **Icon** - icon shown on the node (package)
+
+When creating an extension the following parameters will be given to help create a richer style:  
+* **Global parameters** - parameters that concerns the workspace:
+    * **numberOfPackages** - number of packages on the workspace
+    * **numberOfDependencies** - number of dependencies on the workspace
+    * **numberOfClasses** - number of classes on the workspace
+* **Package parameters** - parameters that concern each package:
+    * **packageElement** - Package element
+    * **name** - name of the package
+    * **numberOfClasses** - number of classes inside the package
+    * **numberOfLines** - number of lines inside the package
+    * **numberOfDependencies** - number of dependencies of the package
+    * **dependencies** - package elements that this package depends on
+
+This allows to have multiple styles to analyse different aspects of the package and the workspace. For example, it is possible to have a style based on the number of classes each package has and check which has more classes or if there is a package with no classes at all, and another style to check if there are packages with more than a number of dependencies or if there are packages with many code lines or a few code lines.  
+
+For a tutorial how to implement an extension for this extension point check the [How-to Style] (../extensionPoints/packdepStyle) section of this wiki.
 
 ###Packdep Action
 
 (descição desta extensão e link para a pagina do wiki com o how to para implementar esta extensão).
-
