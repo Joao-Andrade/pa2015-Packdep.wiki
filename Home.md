@@ -73,5 +73,5 @@ When creating an extension the following parameters will be given to help create
 
 This allows to have multiple action to analyse different aspects of the package.
 
-For a tutorial how to implement an extension for this extension point check the [How-to Action] (./How-to_Action) section of this wiki.
+For a tutorial how to implement an extension for this extension point check the [How to Action] (./How-to_Action) section of this wiki.
 
