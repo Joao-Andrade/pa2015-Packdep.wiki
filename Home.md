@@ -50,4 +50,28 @@ For a tutorial how to implement an extension for this extension point check the 
 
 This extension point allows the component to perform any action (eg:underline something in the graph).
 
+Figure 5 shows how the interaction happens, by clicking on a package (node), it opens a pop-up menu, where the Actions will appear, if there's any action coded.
+
+![figure 5](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_5.png)
+
+To perform an action, it's mandatory that two parameters are filled up, extending the interface of the ActionPoint:
+* **String getActionName** - Name of the action
+* **execute(List<PackageInfo> selectedPackages)** - What the action will really do; The parameter is a list of PackageInfo (will explain better later), and this list contains the packages that are selected.
+
+Figure 6 shows four diferent packages selected, so the action will be perform for the all four packages.
+
+![figure 6](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_6.png)
+
+When creating an extension the following parameters will be given to help create an action:
+* **Package parameters** - parameters that concern each package:
+    * **packageElement** - Package element
+    * **name** - name of the package
+    * **numberOfClasses** - number of classes inside the package
+    * **numberOfLines** - number of lines inside the package
+    * **numberOfDependencies** - number of dependencies of the package
+    * **dependencies** - package elements that this package depends on
+
+This allows to have multiple action to analyse different aspects of the package.
+
+For a tutorial how to implement an extension for this extension point check the [How-to Action] (./How-to_Action) section of this wiki.
 
