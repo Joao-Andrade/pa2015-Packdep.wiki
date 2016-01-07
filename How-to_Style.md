@@ -12,5 +12,7 @@ The name is the name of the style. It will be used on the selection menu as the 
 The class is the class that implements the interface necessary to create an awesome style.  
 
 Now all is left is to do is to develop the class. The init method receives the global information and can be stored in variables. The init method is the first to be called, so the information of the work-space can be available on all methods.  
-Each method receives information regarding a package. This way the function can be developed based on this information to personalize the way it shows each package individually.
+Each method receives information regarding a package. This way the function can be developed based on this information to personalize the way it shows each package individually.  
+
+Each method contains an example of what is supposed to return on their documentation.
 
