@@ -48,4 +48,6 @@ For a tutorial how to implement an extension for this extension point check the 
 
 ###Packdep Action
 
-(descição desta extensão e link para a pagina do wiki com o how to para implementar esta extensão).
+This extension point allows the component to perform any action (eg:underline something in the graph).
+
+
