@@ -2,11 +2,11 @@
 
 First, on the dependencies view, add our component as a necessary plug-in like in figure 1.
 
-![figure 1](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_6.png)  
+![figure 1](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_7.png)  
 
 To create a new style, first create an extension to our extension point like in figure 2.
 
-![figure 2](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_7.png)  
+![figure 2](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_8.png)  
 
 The name is the name of the style. It will be used on the selection menu as the identifier of the style. Be careful as multiple styles can have the same name.  
 The class is the class that implements the interface necessary to create an awesome style.  
