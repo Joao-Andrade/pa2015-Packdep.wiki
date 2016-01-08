@@ -1,6 +1,6 @@
 #### --Before creating an extension, please make sure to read the description of this extension point on the home page of this wiki.--  
 
-First, on the dependencies view, add our component as a necessary plug-in like in figure 1.
+First, on the dependencies view, add our component as a necessary plug-in like in figure 1. Also add the swt library.
 
 ![figure 1](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_7.png)  
 
