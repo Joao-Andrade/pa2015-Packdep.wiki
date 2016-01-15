@@ -75,3 +75,10 @@ This allows to have multiple action to analyse different aspects of the package.
 
 For a tutorial how to implement an extension for this extension point check the [How to Action] (./How-to_Action) section of this wiki.
 
+##Extensions 
+
+###Classdiagram Action 
+
+###Deepsearch event 
+
+This is actually provided as a service and not as an extension point. What our component do with this service is when a user searches for something, if there is a package that contains or is what the user searched for, the package becomes highlighted on our view. This only works if the user leaves the "search for" and "search in" empty or selects the package option. If chooses to "search for" or "search in" for something else, nothing is highlighted. 
