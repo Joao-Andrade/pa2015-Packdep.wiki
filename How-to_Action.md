@@ -6,7 +6,7 @@ First, on the dependencies view, add our component as a necessary plug-in like i
 
 To create a new action, first create an extension to our extension point like in figure 2.
 
-![figure 2](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_9.png) 
+![figure 2](https://raw.github.com/Joao-Andrade/pa2015-Packdep/master/wiki_images/figure_9.jpg) 
 
 The class is the class that implements the interface necessary to create an action (MUST implement all the function of the interface).  
 
