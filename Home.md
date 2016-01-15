@@ -79,6 +79,8 @@ For a tutorial how to implement an extension for this extension point check the 
 
 ###Classdiagram Action 
 
+It's an extension from the actionPoint, ClassDiagram.Action. His function is when the user highlight a class/interface diagram it will highlight the package that contains that class. This only works if there's something highlighted, or it will just show a message on the console that nothing is highlighted.
+
 ###Deepsearch event 
 
 This is actually provided as a service and not as an extension point. What our component do with this service is when a user searches for something, if there is a package that contains or is what the user searched for, the package becomes highlighted on our view. This only works if the user leaves the "search for" and "search in" empty or selects the package option. If chooses to "search for" or "search in" for something else, nothing is highlighted. 
